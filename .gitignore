@@ -1,0 +1,40 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / Rider / VSCode
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+
+# Unreal generated project files
+*.VC.db
+*.VC.opendb
+
+# UBT/UHT generated files
+*.generated.h
+*.gen.cpp
+
+# Crash dumps and diagnostics
+*.dmp
+*.stackdump
+
+# OS files
+.DS_Store
+Thumbs.db
