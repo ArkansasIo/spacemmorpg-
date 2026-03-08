@@ -1,0 +1,147 @@
+// Project Configuration Files - OGameEngine
+// Unreal Engine 5.7 Settings
+
+{
+  "ProjectSettings": {
+    "ProjectName": "OGameEngine",
+    "ProjectVersion": "1.0.0",
+    "EngineVersion": "5.7.0",
+    "TargetPlatforms": ["Windows", "Linux", "Mac"],
+    
+    "CodeSettings": {
+      "SourceCodeEditing": "Supported",
+      "SourceCodeLanguage": "C++20",
+      "CppStandard": 20,
+      "Module": "OGameEngine",
+      "ModulePath": "Source/OGameEngine"
+    },
+    
+    "GameModeSettings": {
+      "DefaultGameMode": "BP_GameMode",
+      "DefaultPlayerController": "BP_PlayerController",
+      "DefaultPawn": "Character",
+      "DefaultPlayerState": "BP_PlayerState",
+      "GameStateClass": "AGameState",
+      "SpectatorClass": "ASpectatorPawn",
+      "HUD": "AHUD"
+    },
+    
+    "GameplaySettings": {
+      "bEnableGamepadSupport": true,
+      "bEnableMouseSupport": true,
+      "bEnableTouchSupport": true,
+      "PlayerMaxWalkSpeed": 600,
+      "PlayerMaxSwimSpeed": 420,
+      "PlayerGravityZ": -980,
+      "MaxJumpHeight": 200,
+      "MaxFallSpeed": 4000
+    },
+    
+    "InputSettings": {
+      "DefaultPlayerInputClass": "/Script/Engine.PlayerInput",
+      "bEnhancedPlayerInput": true,
+      "KeyBindings": {
+        "GamepadAccept": "Gamepad_FaceButton_Bottom",
+        "GamepadCancel": "Gamepad_FaceButton_Right",
+        "GamepadMenu": "Gamepad_Special_Right",
+        "GamepadUI": "Gamepad_Special_Left"
+      }
+    },
+    
+    "UISettings": {
+      "bEnableRichText": true,
+      "DefaultFontSize": 14,
+      "DefaultUIScale": 1.0,
+      "SupportedResolutions": [
+        "1920x1080",
+        "2560x1440",
+        "3840x2160",
+        "1280x720"
+      ]
+    },
+    
+    "NetworkSettings": {
+      "bUseNetReplication": true,
+      "NetServerMaxTickRate": 30,
+      "NetClientTicksPerSecond": 30,
+      "bAllowClientNetTick": false,
+      "bAlwaysRelevant": false,
+      "NetUpdateFrequency": 5.0
+    },
+    
+    "DatabaseSettings": {
+      "bRequiresNetworkConnection": true,
+      "DatabaseType": "PostgreSQL or MongoDB",
+      "ConnectionPoolSize": 10,
+      "QueryTimeout": 30,
+      "bCacheQueries": true
+    },
+    
+    "ServerSettings": {
+      "ServerName": "OGameEngine Server",
+      "ServerPort": 7777,
+      "bIsLanMatch": false,
+      "bIsDedicatedServer": true,
+      "bUseLobbies": true,
+      "bRequirePassword": false,
+      "MaxPlayers": 1000
+    },
+    
+    "ClientSettings": {
+      "bRequestServerNotification": true,
+      "bAutoLogin": false,
+      "SessionTimeout": 3600,
+      "ReconnectAttempts": 3,
+      "ReconnectDelay": 5
+    }
+  },
+  
+  "GameInstanceSettings": {
+    "ClassName": "BP_OGameInstance",
+    "bPersistentWorldClass": true,
+    "bAutoLoad": true,
+    "bSaveProgress": true,
+    "SaveInterval": 300,
+    "BackupCount": 3
+  },
+  
+  "AudioSettings": {
+    "bEnableAudio": true,
+    "Master Volume": 1.0,
+    "MusicVolume": 0.7,
+    "SFXVolume": 0.8,
+    "UIVolume": 0.6,
+    "AmbientVolume": 0.5
+  },
+  
+  "GraphicsSettings": {
+    "DefaultResolution": "1920x1080",
+    "DefaultQuality": "Epic",
+    "bVSync": true,
+    "TargetFrameRate": 60,
+    "MotionBlur": true,
+    "FXAA": true,
+    "AnisotropicFiltering": 8,
+    "LightmassQuality": "Production"
+  },
+  
+  "LogSettings": {
+    "bEnableLogging": true,
+    "bLogToFile": true,
+    "LogPath": "Saved/Logs/",
+    "LogLevel": "Warning",
+    "SpecialLogs": [
+      "OGameEngine=Verbose",
+      "Network=Warning",
+      "Database=Warning"
+    ]
+  },
+  
+  "AnalyticsSettings": {
+    "bEnableAnalytics": true,
+    "AnalyticsProvider": "Custom",
+    "EventTracking": true,
+    "UserTracking": true,
+    "CrashReporting": true
+  }
+}

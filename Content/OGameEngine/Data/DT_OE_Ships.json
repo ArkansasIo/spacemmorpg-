@@ -1,0 +1,30 @@
+[
+  {
+    "ID": "SmallCargo",
+    "DisplayName": "Small Cargo",
+    "BaseMetal": 2000,
+    "BaseCrystal": 2000,
+    "BaseDeuterium": 0,
+    "BuildTime": 120,
+    "CargoCapacity": 5000,
+    "BaseSpeed": 5000,
+    "FuelConsumption": 10,
+    "Attack": 5,
+    "Shield": 10,
+    "Hull": 4000
+  },
+  {
+    "ID": "LightFighter",
+    "DisplayName": "Light Fighter",
+    "BaseMetal": 3000,
+    "BaseCrystal": 1000,
+    "BaseDeuterium": 0,
+    "BuildTime": 90,
+    "CargoCapacity": 50,
+    "BaseSpeed": 12500,
+    "FuelConsumption": 20,
+    "Attack": 50,
+    "Shield": 10,
+    "Hull": 4000
+  }
+]

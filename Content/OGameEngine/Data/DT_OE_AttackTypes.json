@@ -1,0 +1,62 @@
+[
+  {
+    "ID": "StandardAssault",
+    "DisplayName": "Standard Assault",
+    "Description": "Direct fleet engagement with balanced risk and reward.",
+    "AttackType": "Standard",
+    "CombatClass": "Fleet",
+    "BaseSuccessChance": 0.50,
+    "LootFactor": 0.20,
+    "DetectionRisk": 1.00
+  },
+  {
+    "ID": "RaidStrike",
+    "DisplayName": "Raid Strike",
+    "Description": "Fast hit-and-run strike targeting cargo and weak defenses.",
+    "AttackType": "Raid",
+    "CombatClass": "Siege",
+    "BaseSuccessChance": 0.55,
+    "LootFactor": 0.35,
+    "DetectionRisk": 0.90
+  },
+  {
+    "ID": "SpyOperation",
+    "DisplayName": "Spy Operation",
+    "Description": "Intelligence mission to reveal fleet, defense, and resource data.",
+    "AttackType": "Spy",
+    "CombatClass": "Espionage",
+    "BaseSuccessChance": 0.65,
+    "LootFactor": 0.00,
+    "DetectionRisk": 0.60
+  },
+  {
+    "ID": "SabotageOperation",
+    "DisplayName": "Sabotage Operation",
+    "Description": "Covert strike to disable enemy systems and reduce combat readiness.",
+    "AttackType": "Sabotage",
+    "CombatClass": "Sabotage",
+    "BaseSuccessChance": 0.45,
+    "LootFactor": 0.05,
+    "DetectionRisk": 0.95
+  },
+  {
+    "ID": "OrbitalBombardment",
+    "DisplayName": "Orbital Bombardment",
+    "Description": "Heavy siege attack against static defenses and infrastructure.",
+    "AttackType": "Bombardment",
+    "CombatClass": "Siege",
+    "BaseSuccessChance": 0.40,
+    "LootFactor": 0.10,
+    "DetectionRisk": 1.00
+  },
+  {
+    "ID": "PlanetInvasion",
+    "DisplayName": "Planet Invasion",
+    "Description": "Large-scale assault aiming for planetary takeover.",
+    "AttackType": "Invasion",
+    "CombatClass": "Siege",
+    "BaseSuccessChance": 0.30,
+    "LootFactor": 0.50,
+    "DetectionRisk": 1.00
+  }
+]

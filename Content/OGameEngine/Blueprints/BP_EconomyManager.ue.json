@@ -1,0 +1,55 @@
+// Blueprint Class Definition: BP_EconomyManager
+// Extends: AOEEconomyManager
+// Purpose: Production system, cost calculations, upgrades
+
+{
+  "ClassName": "BP_EconomyManager",
+  "BaseClass": "AOEEconomyManager",
+  "Implemented": true,
+  "DataTables": [
+    "DT_Buildings (FOEBuildingRow)",
+    "DT_Ships (FOEShipRow)",
+    "DT_Defenses (FOEDefenseRow)",
+    "DT_Research (FOEResearchRow)"
+  ],
+  "ProductionFormulas": {
+    "MetalMineOutput": "30 * Level * 1.1^Level",
+    "CrystalMineOutput": "20 * Level * 1.1^Level",
+    "DeuteriumOutput": "10 * Level * 1.1^Level * TemperatureFactor",
+    "StorageCapacity": "100000 * 1.1^Level",
+    "BuildTime": "BaseTime * 1.5^(Level-1)"
+  },
+  "Functions": {
+    "CalculateUpgradeCost": "BaseCost * 1.5^CurrentLevel",
+    "CalculateBuildTime": "Duration with energy modifiers",
+    "GetExchangeRate": "Market prices for 5 resources",
+    "CalculateStorageCapacity": "Storage with 1.1x multiplier",
+    "CalculateResourceWaste": "Overflow prevention checks",
+    "ApplyProductionModifiers": "Tech bonuses, alliance bonuses"
+  },
+  "BonusSystems": {
+    "Technology": "Research increases production +5% per level",
+    "Alliance": "Members gain +1% per member bonus",
+    "Infrastructure": "Robotics Factory +5%, Nanite +10%",
+    "Holidays": "Special events grant temporary boosts"
+  },
+  "Queue Management": {
+    "BuildQueue": "Max 10 items, FIFO processing",
+    "ShipQueue": "Unlimited, same order",
+    "DefenseQueue": "Unlimited, same order",
+    "CancelCosts": "90% refund on cancellation"
+  },
+  "Events": [
+    "OnProductionUpdated(Resources)",
+    "OnBuildingStarted(BuildingID, Duration)",
+    "OnBuildingCompleted(BuildingID, NewLevel)",
+    "OnQueueEmpty(QueueType)",
+    "OnStorageOverflow(LostResources)"
+  ],
+  "Blueprint Customization": {
+    "CustomFormulas": "Modify cost/time calculations",
+    "EventHandling": "Add UI notifications",
+    "AudioFeedback": "Completion sounds",
+    "VisualFeedback": "Building animations"
+  }
+}

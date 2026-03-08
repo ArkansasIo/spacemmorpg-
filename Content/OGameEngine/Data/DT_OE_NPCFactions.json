@@ -1,0 +1,72 @@
+[
+  {
+    "ID": "UnionMerchants",
+    "DisplayName": "Union Merchants",
+    "Description": "Trade consortium offering logistics contracts.",
+    "Disposition": "Friendly",
+    "BasePower": 300,
+    "TechLevel": 4,
+    "TradeAffinity": 0.95,
+    "Aggression": 0.05
+  },
+  {
+    "ID": "BorderWardens",
+    "DisplayName": "Border Wardens",
+    "Description": "Defensive patrols that secure transit lanes.",
+    "Disposition": "Friendly",
+    "BasePower": 520,
+    "TechLevel": 6,
+    "TradeAffinity": 0.5,
+    "Aggression": 0.2
+  },
+  {
+    "ID": "NomadArchivists",
+    "DisplayName": "Nomad Archivists",
+    "Description": "Neutral researchers trading star maps and relic intel.",
+    "Disposition": "Neutral",
+    "BasePower": 410,
+    "TechLevel": 8,
+    "TradeAffinity": 0.7,
+    "Aggression": 0.15
+  },
+  {
+    "ID": "IronCorsairs",
+    "DisplayName": "Iron Corsairs",
+    "Description": "Raid-driven warbands attacking weak logistics convoys.",
+    "Disposition": "Hostile",
+    "BasePower": 700,
+    "TechLevel": 5,
+    "TradeAffinity": 0.0,
+    "Aggression": 0.85
+  },
+  {
+    "ID": "VoidSwarm",
+    "DisplayName": "Void Swarm",
+    "Description": "Hostile non-human fleet hives emerging from anomalies.",
+    "Disposition": "Hostile",
+    "BasePower": 980,
+    "TechLevel": 7,
+    "TradeAffinity": 0.0,
+    "Aggression": 0.95
+  },
+  {
+    "ID": "AegisSentinels",
+    "DisplayName": "Aegis Sentinels",
+    "Description": "Ancient guardian protocols protecting relic sectors.",
+    "Disposition": "Guardian",
+    "BasePower": 1200,
+    "TechLevel": 9,
+    "TradeAffinity": 0.0,
+    "Aggression": 0.65
+  },
+  {
+    "ID": "TitanOvermind",
+    "DisplayName": "Titan Overmind",
+    "Description": "Boss-tier command intelligence controlling siege armadas.",
+    "Disposition": "Boss",
+    "BasePower": 2500,
+    "TechLevel": 12,
+    "TradeAffinity": 0.0,
+    "Aggression": 1.0
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "ID": "CoreBelt",
+    "DisplayName": "Core Belt",
+    "Description": "Dense civilized sectors with high trade throughput.",
+    "RegionType": "Core",
+    "ThreatLevel": 3,
+    "ResourceRichness": 1.1,
+    "AnomalyChance": 0.05,
+    "BossSpawnChance": 0.02
+  },
+  {
+    "ID": "OuterRim",
+    "DisplayName": "Outer Rim",
+    "Description": "Sparse but resource-rich frontier space.",
+    "RegionType": "Frontier",
+    "ThreatLevel": 5,
+    "ResourceRichness": 1.25,
+    "AnomalyChance": 0.14,
+    "BossSpawnChance": 0.08
+  },
+  {
+    "ID": "NebulaReach",
+    "DisplayName": "Nebula Reach",
+    "Description": "Sensor-interference region with unstable routes.",
+    "RegionType": "Nebula",
+    "ThreatLevel": 6,
+    "ResourceRichness": 1.05,
+    "AnomalyChance": 0.22,
+    "BossSpawnChance": 0.1
+  },
+  {
+    "ID": "RogueWastes",
+    "DisplayName": "Rogue Wastes",
+    "Description": "Hostile systems controlled by pirate factions.",
+    "RegionType": "Hostile",
+    "ThreatLevel": 8,
+    "ResourceRichness": 1.3,
+    "AnomalyChance": 0.18,
+    "BossSpawnChance": 0.15
+  },
+  {
+    "ID": "AncientVaults",
+    "DisplayName": "Ancient Vaults",
+    "Description": "Relic sectors with high event volatility.",
+    "RegionType": "Relic",
+    "ThreatLevel": 7,
+    "ResourceRichness": 1.4,
+    "AnomalyChance": 0.28,
+    "BossSpawnChance": 0.2
+  }
+]

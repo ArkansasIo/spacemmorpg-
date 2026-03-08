@@ -1,0 +1,246 @@
+// Default Input Bindings - OGameEngine
+// Unreal Engine 5 Input System Configuration
+
+{
+  "InputBindings": {
+    
+    "KeyboardBindings": {
+      "GameplayMode": {
+        "Tab": {
+          "Action": "ToggleMainHUD",
+          "Description": "Show/hide main HUD",
+          "bUI": false
+        },
+        "M": {
+          "Action": "ShowGalaxyMap",
+          "Description": "Open galaxy map",
+          "bUI": true
+        },
+        "F": {
+          "Action": "ShowFleetPanel",
+          "Description": "Open fleet management",
+          "bUI": true
+        },
+        "B": {
+          "Action": "ShowBuildingsPanel",
+          "Description": "Open buildings/queue",
+          "bUI": true
+        },
+        "R": {
+          "Action": "ShowResearchTree",
+          "Description": "Open research tech tree",
+          "bUI": true
+        },
+        "A": {
+          "Action": "ShowAlliancePanel",
+          "Description": "Open alliance/diplomacy",
+          "bUI": true
+        },
+        "N": {
+          "Action": "ShowNotifications",
+          "Description": "Open reports/notifications",
+          "bUI": true
+        },
+        "Escape": {
+          "Action": "ShowPauseMenu",
+          "Description": "Open pause/settings menu",
+          "bUI": true
+        },
+        "One": {
+          "Action": "SwitchPlanet",
+          "Args": [0],
+          "Description": "Select planet 1"
+        },
+        "Two": {
+          "Action": "SwitchPlanet",
+          "Args": [1],
+          "Description": "Select planet 2"
+        },
+        "Three": {
+          "Action": "SwitchPlanet",
+          "Args": [2],
+          "Description": "Select planet 3"
+        },
+        "Four": {
+          "Action": "SwitchPlanet",
+          "Args": [3],
+          "Description": "Select planet 4"
+        },
+        "Five": {
+          "Action": "SwitchPlanet",
+          "Args": [4],
+          "Description": "Select planet 5"
+        },
+        "Six": {
+          "Action": "SwitchPlanet",
+          "Args": [5],
+          "Description": "Select planet 6"
+        },
+        "F1": {
+          "Action": "ShowHelp",
+          "Description": "Open help/tutorial"
+        },
+        "F12": {
+          "Action": "TakeScreenshot",
+          "Description": "Capture screenshot"
+        }
+      },
+      
+      "UIMode": {
+        "Escape": {
+          "Action": "CloseUI",
+          "Description": "Close current panel"
+        },
+        "Enter": {
+          "Action": "ConfirmSelection",
+          "Description": "Confirm button/dialog"
+        },
+        "Space": {
+          "Action": "ToggleFocus",
+          "Description": "Switch UI focus"
+        },
+        "Tab": {
+          "Action": "CycleTab",
+          "Description": "Navigate tabs"
+        }
+      }
+    },
+    
+    "MouseBindings": {
+      "LeftClick": {
+        "Action": "SelectOrConfirm",
+        "Description": "Select UI element or action",
+        "bUsed": true
+      },
+      "RightClick": {
+        "Action": "ShowContextMenu",
+        "Description": "Show context menu",
+        "bUsed": true
+      },
+      "MiddleClick": {
+        "Action": "ResetView",
+        "Description": "Reset camera/view",
+        "bUsed": true
+      },
+      "ScrollUp": {
+        "Action": "ZoomIn",
+        "Description": "Zoom in on map",
+        "bUsed": true
+      },
+      "ScrollDown": {
+        "Action": "ZoomOut",
+        "Description": "Zoom out on map",
+        "bUsed": true
+      },
+      "Drag": {
+        "Action": "PanView",
+        "Description": "Pan camera on map",
+        "bUsed": true
+      }
+    },
+    
+    "GamepadBindings": {
+      "Gamepad_FaceButton_Bottom": {
+        "Action": "Accept",
+        "Description": "Confirm selection (A)"
+      },
+      "Gamepad_FaceButton_Right": {
+        "Action": "Cancel",
+        "Description": "Cancel action (B)"
+      },
+      "Gamepad_FaceButton_Left": {
+        "Action": "ShowInventory",
+        "Description": "Show resources (X)"
+      },
+      "Gamepad_FaceButton_Top": {
+        "Action": "ShowStats",
+        "Description": "Show stats (Y)"
+      },
+      "Gamepad_LeftShoulder": {
+        "Action": "PreviousPlanet",
+        "Description": "Previous planet (LB)"
+      },
+      "Gamepad_RightShoulder": {
+        "Action": "NextPlanet",
+        "Description": "Next planet (RB)"
+      },
+      "Gamepad_Special_Right": {
+        "Action": "ShowPauseMenu",
+        "Description": "Pause menu (Start)"
+      },
+      "Gamepad_Special_Left": {
+        "Action": "ShowHUD",
+        "Description": "Toggle HUD (Back)"
+      },
+      "Gamepad_LeftTrigger": {
+        "Action": "CameraRotateLeft",
+        "Description": "Rotate view left"
+      },
+      "Gamepad_RightTrigger": {
+        "Action": "CameraRotateRight",
+        "Description": "Rotate view right"
+      },
+      "Gamepad_LeftX": {
+        "Action": "MoveX",
+        "Description": "Horizontal movement"
+      },
+      "Gamepad_LeftY": {
+        "Action": "MoveY",
+        "Description": "Vertical movement"
+      },
+      "Gamepad_RightX": {
+        "Action": "LookX",
+        "Description": "Camera horizontal"
+      },
+      "Gamepad_RightY": {
+        "Action": "LookY",
+        "Description": "Camera vertical"
+      }
+    }
+  },
+  
+  "ActionMappings": {
+    "Jump": ["Space", "Gamepad_FaceButton_Bottom"],
+    "Fire": ["LeftMouseButton", "Gamepad_RightTrigger"],
+    "Interact": ["E", "Gamepad_FaceButton_Bottom"],
+    "Pause": ["P", "Escape", "Gamepad_Special_Right"],
+    "Accept": ["Enter", "Gamepad_FaceButton_Bottom"],
+    "Cancel": ["Escape", "Gamepad_FaceButton_Right"]
+  },
+  
+  "AxisMappings": {
+    "MoveForward": [
+      {"Key": "W", "Scale": 1.0},
+      {"Key": "S", "Scale": -1.0},
+      {"Key": "Gamepad_LeftY", "Scale": 1.0}
+    ],
+    "MoveRight": [
+      {"Key": "D", "Scale": 1.0},
+      {"Key": "A", "Scale": -1.0},
+      {"Key": "Gamepad_LeftX", "Scale": 1.0}
+    ],
+    "LookUp": [
+      {"Key": "MouseY", "Scale": -1.0},
+      {"Key": "Gamepad_RightY", "Scale": -1.0}
+    ],
+    "LookRight": [
+      {"Key": "MouseX", "Scale": 1.0},
+      {"Key": "Gamepad_RightX", "Scale": 1.0}
+    ]
+  },
+  
+  "InputModes": {
+    "GameOnly": "Only gameplay input processed",
+    "GameAndUI": "Game and UI input (mouse free)",
+    "UIOnly": "Only UI input (game frozen)"
+  },
+  
+  "MouseSettings": {
+    "bShowCursor": true,
+    "bEnableMouseOverGestures": true,
+    "bLockToViewport": false,
+    "Sensitivity": 1.0,
+    "bInvertX": false,
+    "bInvertY": false
+  }
+}

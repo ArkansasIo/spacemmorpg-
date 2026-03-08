@@ -1,0 +1,52 @@
+[
+  {
+    "ID": "ClassicFrontier",
+    "DisplayName": "Classic Frontier",
+    "Description": "Balanced universe intended for standard progression.",
+    "GalaxyCount": 5,
+    "SystemsPerGalaxy": 500,
+    "PlanetsPerSystem": 15,
+    "EventFrequency": 1.0,
+    "NpcDensity": 1.0
+  },
+  {
+    "ID": "WarfrontSector",
+    "DisplayName": "Warfront Sector",
+    "Description": "High-conflict universe with frequent invasions.",
+    "GalaxyCount": 7,
+    "SystemsPerGalaxy": 520,
+    "PlanetsPerSystem": 15,
+    "EventFrequency": 1.5,
+    "NpcDensity": 1.2
+  },
+  {
+    "ID": "AncientVoid",
+    "DisplayName": "Ancient Void",
+    "Description": "Anomaly-heavy universe with rare rewards.",
+    "GalaxyCount": 6,
+    "SystemsPerGalaxy": 540,
+    "PlanetsPerSystem": 16,
+    "EventFrequency": 1.3,
+    "NpcDensity": 0.9
+  },
+  {
+    "ID": "CommerceWeb",
+    "DisplayName": "Commerce Web",
+    "Description": "Trade-centric universe with friendly NPC hubs.",
+    "GalaxyCount": 4,
+    "SystemsPerGalaxy": 480,
+    "PlanetsPerSystem": 14,
+    "EventFrequency": 0.9,
+    "NpcDensity": 1.4
+  },
+  {
+    "ID": "EndgameNexus",
+    "DisplayName": "Endgame Nexus",
+    "Description": "Late-game universe with boss encounters and ascension paths.",
+    "GalaxyCount": 8,
+    "SystemsPerGalaxy": 600,
+    "PlanetsPerSystem": 16,
+    "EventFrequency": 1.8,
+    "NpcDensity": 1.6
+  }
+]

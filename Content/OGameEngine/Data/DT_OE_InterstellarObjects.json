@@ -1,0 +1,82 @@
+[
+  {
+    "ID": "YellowDwarf",
+    "DisplayName": "Yellow Dwarf Star",
+    "Description": "Stable main sequence star ideal for colonization.",
+    "ObjectType": "Star",
+    "HazardLevel": 1,
+    "ResourcePotential": 4,
+    "NavigationDifficulty": 1,
+    "SpawnWeight": 1.25
+  },
+  {
+    "ID": "BinaryGiant",
+    "DisplayName": "Binary Giant",
+    "Description": "Dual-star system with difficult gravity lanes.",
+    "ObjectType": "Star",
+    "HazardLevel": 4,
+    "ResourcePotential": 6,
+    "NavigationDifficulty": 5,
+    "SpawnWeight": 0.65
+  },
+  {
+    "ID": "FrozenMoon",
+    "DisplayName": "Frozen Moon",
+    "Description": "Cold moon with deuterium-rich crust.",
+    "ObjectType": "Moon",
+    "HazardLevel": 2,
+    "ResourcePotential": 7,
+    "NavigationDifficulty": 2,
+    "SpawnWeight": 1.05
+  },
+  {
+    "ID": "DenseAsteroidBelt",
+    "DisplayName": "Dense Asteroid Belt",
+    "Description": "Large debris belt rich in metal fragments.",
+    "ObjectType": "AsteroidField",
+    "HazardLevel": 3,
+    "ResourcePotential": 8,
+    "NavigationDifficulty": 4,
+    "SpawnWeight": 1.15
+  },
+  {
+    "ID": "IonNebula",
+    "DisplayName": "Ion Nebula",
+    "Description": "Electrified cloud that disrupts weapon locks.",
+    "ObjectType": "Nebula",
+    "HazardLevel": 5,
+    "ResourcePotential": 3,
+    "NavigationDifficulty": 6,
+    "SpawnWeight": 0.75
+  },
+  {
+    "ID": "RogueComet",
+    "DisplayName": "Rogue Comet",
+    "Description": "Fast-moving icy object with rare salvage.",
+    "ObjectType": "Comet",
+    "HazardLevel": 4,
+    "ResourcePotential": 6,
+    "NavigationDifficulty": 7,
+    "SpawnWeight": 0.6
+  },
+  {
+    "ID": "CollapsedCore",
+    "DisplayName": "Collapsed Core",
+    "Description": "Dangerous compact remnant with extreme gravity.",
+    "ObjectType": "BlackHole",
+    "HazardLevel": 10,
+    "ResourcePotential": 9,
+    "NavigationDifficulty": 10,
+    "SpawnWeight": 0.2
+  },
+  {
+    "ID": "AncientDerelict",
+    "DisplayName": "Ancient Derelict",
+    "Description": "Derelict megaship containing risky expedition rewards.",
+    "ObjectType": "Derelict",
+    "HazardLevel": 6,
+    "ResourcePotential": 10,
+    "NavigationDifficulty": 8,
+    "SpawnWeight": 0.45
+  }
+]

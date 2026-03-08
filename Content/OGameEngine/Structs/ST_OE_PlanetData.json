@@ -1,0 +1,10 @@
+{
+  "PlanetID": "string",
+  "PlanetName": "string",
+  "OwnerPlayerID": "string",
+  "Coordinates": "FOECoordinates",
+  "PlanetType": "EOEPlanetType",
+  "Resources": "FOEResourceSet",
+  "StorageCap": "FOEResourceSet",
+  "Production": "FOEProductionSnapshot"
+}

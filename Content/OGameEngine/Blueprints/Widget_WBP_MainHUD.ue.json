@@ -1,0 +1,124 @@
+// Widget Blueprint Definition: WBP_MainHUD
+// Extends: UOEMainHUDWidget
+// Purpose: Main UI with 8-page navigation system
+
+{
+  "ClassName": "WBP_MainHUD",
+  "BaseClass": "UOEMainHUDWidget",
+  "WidgetType": "Canvas Panel",
+  "Pages": [
+    {
+      "Page": "Overview",
+      "Components": [
+        "PlanetSelector",
+        "ResourceDisplay",
+        "ProductionInfo",
+        "QueueStatus"
+      ],
+      "Binding": "ShowOverview()"
+    },
+    {
+      "Page": "Galaxy",
+      "Components": [
+        "GalaxyMapWidget",
+        "SystemList",
+        "PlanetList",
+        "CoordinateDisplay"
+      ],
+      "Binding": "ShowGalaxyMap()"
+    },
+    {
+      "Page": "Fleet",
+      "Components": [
+        "FleetList",
+        "FleetDetails",
+        "MissionSelector",
+        "TargetSelector"
+      ],
+      "Binding": "ShowFleetPanel()"
+    },
+    {
+      "Page": "Buildings",
+      "Components": [
+        "BuildingsList",
+        "ConstructionQueue",
+        "UpgradeOptions",
+        "CostDisplay"
+      ],
+      "Binding": "ShowBuildingQueue()"
+    },
+    {
+      "Page": "Research",
+      "Components": [
+        "ResearchTree",
+        "CurrentResearch",
+        "Prerequisites",
+        "TimeRemaining"
+      ],
+      "Binding": "ShowResearchPanel()"
+    },
+    {
+      "Page": "Alliance",
+      "Components": [
+        "AllianceInfo",
+        "MemberList",
+        "DiplomacyStatus",
+        "TreatyDisplay"
+      ],
+      "Binding": "ShowAlliancePanel()"
+    },
+    {
+      "Page": "Reports",
+      "Components": [
+        "ReportsList",
+        "ReadStatus",
+        "Filters",
+        "ArchiveButton"
+      ],
+      "Binding": "ShowReportsPanel()"
+    },
+    {
+      "Page": "Settings",
+      "Components": [
+        "AudioSettings",
+        "GraphicsSettings",
+        "GameplaySettings",
+        "SaveButton"
+      ],
+      "Binding": "ShowSettingsPanel()"
+    }
+  ],
+  "Functions": {
+    "SwitchPage": "Navigate to selected page, unload previous",
+    "UpdateResourceDisplay": "Refresh resource counter",
+    "UpdateProductionDisplay": "Show current production rates",
+    "ShowNotification": "Display toast message",
+    "RefreshAllPages": "Update all visible data"
+  },
+  "Animations": [
+    "PageTransition (Fade)",
+    "ResourceGain (Green highlight)",
+    "ResourceLoss (Red highlight)",
+    "QueueCompletion (Bounce)",
+    "AlertWarning (Pulse)"
+  ],
+  "Styling": {
+    "Theme": "Sci-Fi military",
+    "ColorScheme": "Blue/Cyan primary, red warnings",
+    "FontFamily": "Futura or custom sci-fi font",
+    "Resolution": "2560x1440 base, scales to all resolutions"
+  },
+  "Events": [
+    "OnPageSwitched(NewPage)",
+    "OnResourceUpdated(Resources)",
+    "OnNotificationShown(Message)",
+    "OnBuildingQueueUpdated(Queue)"
+  ],
+  "Blueprint Customization": {
+    "LayoutDesign": "Customize page layouts",
+    "ColorTheme": "Change UI colors",
+    "Animation": "Add custom transitions",
+    "Localization": "Translate all text",
+    "Performance": "Optimize for low-end devices"
+  }
+}

@@ -1,0 +1,41 @@
+// Blueprint Class Definition: BP_GameMode
+// Extends: AOEGameModeBase
+// Purpose: Configures game rules, player spawn, and initialization
+
+{
+  "ClassName": "BP_GameMode",
+  "BaseClass": "AOEGameModeBase",
+  "Implemented": true,
+  "Properties": {
+    "PlayerControllerClass": "BP_PlayerController",
+    "PlayerStateClass": "BP_PlayerState",
+    "DefaultPawnClass": "Character",
+    "GameStateClass": "AGameState",
+    "Spectator Class": "ASpectatorPawn"
+  },
+  "Functions": {
+    "BeginPlay": "Initialize managers, load game state, start production timers",
+    "PostLogin": "Create player character, load planets, initialize HUD, sync time",
+    "Logout": "Save progress, clean up player data, remove from active players",
+    "StartPlay": "Broadcast game start, show UI, check for returning players"
+  },
+  "Events": [
+    "OnGameStarted",
+    "OnPlayerJoined(PlayerID)",
+    "OnPlayerLeft(PlayerID)",
+    "OnProductionTick",
+    "OnBuildingCompleted"
+  ],
+  "Configuration": {
+    "MaxPlayers": 1000,
+    "ProductionUpdateInterval": 60.0,
+    "ServerTimeUpdateInterval": 300.0,
+    "AutoSaveInterval": 300.0,
+    "InactivityTimeout": 3600.0
+  },
+  "Blueprint Overrides": {
+    "Setup": "Assign starting resources, configure difficulty",
+    "Feedback": "Add visual effects for game start, sounds",
+    "UI": "Show welcome screen, initial tutorial"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "ID": "SolarFlareStorm",
+    "DisplayName": "Solar Flare Storm",
+    "Description": "A star-wide flare surge disrupts energy networks.",
+    "EventType": "Catastrophe",
+    "MinThreat": 2,
+    "MaxThreat": 8,
+    "DurationMinutes": 90,
+    "TriggerWeight": 0.9
+  },
+  {
+    "ID": "PirateIncursion",
+    "DisplayName": "Pirate Incursion",
+    "Description": "Hostile raiders strike outer systems.",
+    "EventType": "Invasion",
+    "MinThreat": 4,
+    "MaxThreat": 10,
+    "DurationMinutes": 120,
+    "TriggerWeight": 1.2
+  },
+  {
+    "ID": "QuantumMarketBoom",
+    "DisplayName": "Quantum Market Boom",
+    "Description": "Temporary surge in trade profits and exchange rates.",
+    "EventType": "Economic",
+    "MinThreat": 1,
+    "MaxThreat": 4,
+    "DurationMinutes": 60,
+    "TriggerWeight": 1.0
+  },
+  {
+    "ID": "WormholeChain",
+    "DisplayName": "Wormhole Chain",
+    "Description": "Instability opens short-lived travel corridors.",
+    "EventType": "Exploration",
+    "MinThreat": 3,
+    "MaxThreat": 7,
+    "DurationMinutes": 75,
+    "TriggerWeight": 0.8
+  },
+  {
+    "ID": "AncientGuardianAwakening",
+    "DisplayName": "Ancient Guardian Awakening",
+    "Description": "A boss-class guardian activates in relic sectors.",
+    "EventType": "BossSpawn",
+    "MinThreat": 7,
+    "MaxThreat": 10,
+    "DurationMinutes": 180,
+    "TriggerWeight": 0.55
+  },
+  {
+    "ID": "DiplomaticSummit",
+    "DisplayName": "Diplomatic Summit",
+    "Description": "NPC mediators reduce war penalties temporarily.",
+    "EventType": "Diplomacy",
+    "MinThreat": 1,
+    "MaxThreat": 5,
+    "DurationMinutes": 45,
+    "TriggerWeight": 0.65
+  },
+  {
+    "ID": "DarkMatterBloom",
+    "DisplayName": "Dark Matter Bloom",
+    "Description": "Rare dark matter signatures appear across asteroid fields.",
+    "EventType": "Anomaly",
+    "MinThreat": 5,
+    "MaxThreat": 9,
+    "DurationMinutes": 110,
+    "TriggerWeight": 0.5
+  },
+  {
+    "ID": "WarDrill",
+    "DisplayName": "War Drill",
+    "Description": "Combat simulations increase fleet weapon calibration.",
+    "EventType": "Military",
+    "MinThreat": 2,
+    "MaxThreat": 6,
+    "DurationMinutes": 50,
+    "TriggerWeight": 0.85
+  }
+]

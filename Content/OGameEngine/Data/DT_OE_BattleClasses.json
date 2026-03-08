@@ -1,0 +1,68 @@
+[
+  {
+    "ID": "PvPSkirmish",
+    "DisplayName": "PvP Skirmish",
+    "Description": "Small engagement between player fleets.",
+    "BattleType": "Skirmish",
+    "BattleMode": "PvP",
+    "CombatClass": "Fleet",
+    "AggressionModifier": 1.00,
+    "DamageModifier": 1.00,
+    "LootModifier": 1.00
+  },
+  {
+    "ID": "PvPAssault",
+    "DisplayName": "PvP Assault",
+    "Description": "Large offensive action between players.",
+    "BattleType": "Assault",
+    "BattleMode": "PvP",
+    "CombatClass": "Fleet",
+    "AggressionModifier": 1.15,
+    "DamageModifier": 1.10,
+    "LootModifier": 1.20
+  },
+  {
+    "ID": "PvESiege",
+    "DisplayName": "PvE Siege",
+    "Description": "Siege battle against AI fortifications or events.",
+    "BattleType": "Siege",
+    "BattleMode": "PvE",
+    "CombatClass": "Siege",
+    "AggressionModifier": 1.20,
+    "DamageModifier": 1.15,
+    "LootModifier": 1.05
+  },
+  {
+    "ID": "ReconClash",
+    "DisplayName": "Recon Clash",
+    "Description": "Detection and pursuit conflict during spy operations.",
+    "BattleType": "ReconClash",
+    "BattleMode": "PvP",
+    "CombatClass": "Espionage",
+    "AggressionModifier": 0.75,
+    "DamageModifier": 0.80,
+    "LootModifier": 0.20
+  },
+  {
+    "ID": "SabotageStrike",
+    "DisplayName": "Sabotage Strike",
+    "Description": "Covert disruption phase with limited direct combat.",
+    "BattleType": "SabotageStrike",
+    "BattleMode": "PvP",
+    "CombatClass": "Sabotage",
+    "AggressionModifier": 0.90,
+    "DamageModifier": 0.95,
+    "LootModifier": 0.40
+  },
+  {
+    "ID": "BossEncounter",
+    "DisplayName": "Boss Encounter",
+    "Description": "High-threat monster or anomaly engagement.",
+    "BattleType": "BossEncounter",
+    "BattleMode": "PvE",
+    "CombatClass": "MonsterHunt",
+    "AggressionModifier": 1.30,
+    "DamageModifier": 1.25,
+    "LootModifier": 1.35
+  }
+]

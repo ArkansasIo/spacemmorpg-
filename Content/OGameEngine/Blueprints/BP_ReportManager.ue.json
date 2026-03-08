@@ -1,0 +1,73 @@
+// Blueprint Class Definition: BP_ReportManager
+// Extends: AOEReportManager
+// Purpose: Event notifications, message system, archival
+
+{
+  "ClassName": "BP_ReportManager",
+  "BaseClass": "AOEReportManager",
+  "Implemented": true,
+  "ReportTypes": [
+    "Espionage (Intelligence gathered)",
+    "Combat (Battle results)",
+    "Diplomacy (Relation changes)",
+    "Construction (Building updates)",
+    "Research (Tech completion)",
+    "Harvest (Resource gathering)",
+    "Expedition (Exploration results)",
+    "Other (Miscellaneous)"
+  ],
+  "Functions": {
+    "CreateReport": "Auto-timestamped dispatch",
+    "GetPlayerReports": "Retrieve all reports",
+    "GetUnreadReports": "Filter new messages",
+    "MarkReportAsRead": "UI state tracking",
+    "DeleteReport": "Manual removal",
+    "ArchiveOldReports": "Automatic cleanup (30 days default)",
+    "SearchReports": "Query by type/date",
+    "GetReportCount": "Total/unread count"
+  },
+  "ReportSystem": {
+    "AutoTimestamp": "Server time (unix)",
+    "Sorting": "Newest first by default",
+    "Filtering": "By type, date, sender",
+    "ReadStatus": "Tracked per report",
+    "Persistence": "Saved to database"
+  },
+  "Archival": {
+    "OldThreshold": "30 days (configurable)",
+    "Conditions": "Only archived if read",
+    "Retrieval": "Can restore from archive",
+    "Purge": "Permanent delete after 90 days",
+    "Export": "Save reports locally"
+  },
+  "NotificationSystem": {
+    "Popup": "Toast on new report",
+    "Sound": "Audio alert for important",
+    "Icon": "Visual indicator in HUD",
+    "Badge": "Unread count display",
+    "Priority": "Urgent reports float to top"
+  },
+  "ReportContent": {
+    "Source": "System/Player name",
+    "Subject": "Short title",
+    "Body": "Detailed message",
+    "Metadata": "Optional linked data",
+    "Actions": "Quick response buttons"
+  },
+  "Events": [
+    "OnReportCreated(ReportID)",
+    "OnReportRead(ReportID)",
+    "OnReportDeleted(ReportID)",
+    "OnReportArchived(ReportID)",
+    "OnNewReportAlert(ReportCount)",
+    "OnCombatReportCreated(CombatData)",
+    "OnEspionageReportCreated(IntelData)"
+  ],
+  "BlueprintCustomization": {
+    "CustomReports": "Add report types",
+    "Notifications": "Custom alert sounds",
+    "UI": "Report display interface",
+    "Archival": "Custom retention rules",
+    "Export": "Save to file formats"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "ID": "RocketLauncher",
+    "DisplayName": "Rocket Launcher",
+    "BaseMetal": 2000,
+    "BaseCrystal": 0,
+    "BaseDeuterium": 0,
+    "BuildTime": 60,
+    "Attack": 80,
+    "Shield": 20,
+    "Hull": 2000
+  }
+]

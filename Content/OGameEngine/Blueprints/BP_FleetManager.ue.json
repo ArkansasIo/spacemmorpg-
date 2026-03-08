@@ -1,0 +1,70 @@
+// Blueprint Class Definition: BP_FleetManager
+// Extends: AOEFleetManager
+// Purpose: Fleet operations, combat, logistics, travel
+
+{
+  "ClassName": "BP_FleetManager",
+  "BaseClass": "AOEFleetManager",
+  "Implemented": true,
+  "MissionTypes": [
+    "Attack",
+    "Transport",
+    "Deploy",
+    "Espionage",
+    "Colonize",
+    "Recycle",
+    "ACSAttack",
+    "ACSDefend",
+    "Expedition",
+    "MoonDestroy",
+    "HoldPosition"
+  ],
+  "Functions": {
+    "CreateFleetOrder": "Instantiate new fleet",
+    "SendFleet": "Launch with speed control (10-100%)",
+    "RecallFleet": "Abort mission, return home",
+    "ExecuteCombat": "Resolve fleet vs fleet battle",
+    "HasFleetArrived": "Check arrival status",
+    "CalculateFuelConsumption": "Fuel based on distance/speed",
+    "AddFleetCargo": "Add resources to transport",
+    "RemoveFleetCargo": "Remove resources, check capacity",
+    "CalculateTravelTime": "Duration based on distance/speed",
+    "GetFleetStatus": "Current fleet state query"
+  },
+  "TravelSystem": {
+    "Distance": "Calculated from coordinates",
+    "Speed": "70% to 100% control",
+    "Fuel": "Consumption +10% at max speed",
+    "Duration": "(35000/Speed%) * sqrt(Distance*10/FleetSpeed) + 10s",
+    "Arrival": "Automatic mission execution"
+  },
+  "CombatSystem": {
+    "AttackPower": "Sum(Ships * ShipStats.Attack)",
+    "DefensePower": "Sum(Defenses + Ships * Stats.Defense)",
+    "Casualties": "Percentage loss based on strength ratio",
+    "Victor": "Higher power wins",
+    "Spoils": "Victor loots resources/cargo"
+  },
+  "CargoSystem": {
+    "Capacity": "Ship type dependent",
+    "LoadCheck": "Validate before transport",
+    "Unload": "Deposit at destination",
+    "CargoDamage": "Some loss in combat"
+  },
+  "Events": [
+    "OnFleetSent(FleetID, TargetCoords)",
+    "OnFleetRecalled(FleetID)",
+    "OnFleetArrived(FleetID, DestCoords)",
+    "OnFleetArrival(AttackFleet, TargetFleet)",
+    "OnCombatResolved(Victor, Loser)",
+    "OnCargoLoaded(Amount)",
+    "OnCargoUnloaded(Amount)"
+  ],
+  "BlueprintCustomization": {
+    "CustomFleets": "Add new ship types",
+    "CustomMissions": "New mission types",
+    "CombatRules": "Modify combat calculations",
+    "VFX": "Fleet visuals and animations",
+    "Audio": "Engine/weapon sounds"
+  }
+}

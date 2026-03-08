@@ -1,0 +1,227 @@
+// Widget Specifications - Supporting UI Widgets for OGameEngine
+// Blueprint base class: UUserWidget
+
+{
+  "UIWidgetSuite": {
+    "PrimaryHUD": "WBP_MainHUD (8 pages - main controller)",
+    
+    "WidgetBreakdown": [
+      {
+        "Widget": "WBP_PlanetOverview",
+        "Purpose": "Planet dashboard showing current status",
+        "Components": [
+          "Planet name display",
+          "Resource counters (5 types)",
+          "Production rates & times",
+          "Building queue overview",
+          "Population stats",
+          "Defense status"
+        ],
+        "Events": [
+          "OnResourceChanged",
+          "OnProductionUpdated",
+          "OnQueueChanged"
+        ]
+      },
+      {
+        "Widget": "WBP_GalaxyMap",
+        "Purpose": "Interactive galaxy navigation",
+        "Components": [
+          "Galaxy selector (1-5)",
+          "System grid (500 systems)",
+          "Planet list (15 per system)",
+          "Coordinate display",
+          "Ownership indicators",
+          "Zoom controls"
+        ],
+        "Features": [
+          "Click to select planet",
+          "Right-click for context menu",
+          "Drag to pan",
+          "Search/filter",
+          "Visibility by owner"
+        ]
+      },
+      {
+        "Widget": "WBP_FleetPanel",
+        "Purpose": "Fleet management and dispatch",
+        "Components": [
+          "Fleet list by planet",
+          "Fleet composition",
+          "Mission selector",
+          "Target selector",
+          "Speed control",
+          "Status display"
+        ],
+        "Features": [
+          "Create new fleet",
+          "Send fleet",
+          "Recall fleet",
+          "Fleet status tracked",
+          "ETA countdown"
+        ]
+      },
+      {
+        "Widget": "WBP_BuildingsPanel",
+        "Purpose": "Construction queue manager",
+        "Components": [
+          "Available buildings",
+          "Cost display",
+          "Time estimate",
+          "Prerequisites check",
+          "Build queue preview",
+          "Current level display"
+        ],
+        "Features": [
+          "Start construction",
+          "View cost breakdown",
+          "See time remaining",
+          "Cancel building",
+          "Queue multiple"
+        ]
+      },
+      {
+        "Widget": "WBP_ResearchPanel",
+        "Purpose": "Technology tree viewer",
+        "Components": [
+          "Research tree graph",
+          "Current research",
+          "Prerequisite links",
+          "Time remaining",
+          "Bonus display",
+          "Level progress bar"
+        ],
+        "Features": [
+          "Click to research",
+          "See requirements",
+          "Track progress",
+          "Queue next tech",
+          "View all techs"
+        ]
+      },
+      {
+        "Widget": "WBP_AlliancePanel",
+        "Purpose": "Alliance and diplomacy UI",
+        "Components": [
+          "Alliance info",
+          "Member list",
+          "Diplomacy matrix",
+          "War status",
+          "Treaty display",
+          "Communication"
+        ],
+        "Features": [
+          "Create alliance",
+          "Join/leave",
+          "Manage members",
+          "Set relations",
+          "Send messages"
+        ]
+      },
+      {
+        "Widget": "WBP_ReportsPanel",
+        "Purpose": "Message and notification center",
+        "Components": [
+          "Report list",
+          "Read/unread status",
+          "Type filter",
+          "Date sorting",
+          "Report viewer",
+          "Archive button"
+        ],
+        "Features": [
+          "Filter by type",
+          "Search content",
+          "Mark as read",
+          "Delete report",
+          "Archive old",
+          "Quick actions"
+        ]
+      },
+      {
+        "Widget": "WBP_SettingsPanel",
+        "Purpose": "Gameplay settings",
+        "Components": [
+          "Audio sliders",
+          "Graphics options",
+          "Gameplay settings",
+          "Accessibility",
+          "Save/load buttons"
+        ],
+        "Features": [
+          "Adjust volume",
+          "Change resolution",
+          "Gameplay speed",
+          "Text size",
+          "Colorblind mode"
+        ]
+      }
+    ],
+    
+    "SupportingWidgets": [
+      {
+        "Widget": "WBP_ResourceDisplay",
+        "Purpose": "Header showing current resources",
+        "Updates": "Real-time on production tick"
+      },
+      {
+        "Widget": "WBP_NotificationToast",
+        "Purpose": "Popup notifications",
+        "Examples": "Building complete, fleet arrived"
+      },
+      {
+        "Widget": "WBP_MiniMap",
+        "Purpose": "Small galaxy overview",
+        "Features": "Shows nearby systems, player density"
+      },
+      {
+        "Widget": "WBP_ProductionQueue",
+        "Purpose": "Queue status indicator",
+        "Updates": "Shows ETA for next completion"
+      },
+      {
+        "Widget": "WBP_ContextMenu",
+        "Purpose": "Right-click options",
+        "Usage": "Planet actions, target selection"
+      }
+    ]
+  },
+  
+  "DesignGuidelines": {
+    "Theme": "Futuristic military command interface",
+    "ColorPalette": {
+      "Primary": "#00CCFF (Cyan)",
+      "Secondary": "#0055AA (Deep Blue)",
+      "Accent": "#FF3300 (Red warning)",
+      "Success": "#00FF00 (Green)",
+      "Neutral": "#CCCCCC (Gray)"
+    },
+    "Typography": {
+      "Title": "Bold sci-fi font, 32pt",
+      "Header": "Bold sci-fi font, 24pt",
+      "Body": "Regular font, 14pt",
+      "Small": "Regular font, 12pt"
+    },
+    "Spacing": {
+      "Margin": "16px",
+      "Padding": "8px",
+      "Gap": "4px"
+    }
+  },
+  
+  "InteractionPatterns": {
+    "Selection": "Click to select, highlight in cyan",
+    "Confirmation": "Double-click or button press",
+    "Context": "Right-click for quick actions",
+    "Feedback": "Toast notification on action",
+    "Undo": "Cancel buttons where applicable"
+  },
+  
+  "Performance": {
+    "PageCaching": "Keep recently viewed pages",
+    "LazyLoading": "Load big lists on demand",
+    "AnimationFrameRate": "60 FPS targeting",
+    "TextureResolution": "1K base, scales down",
+    "UpdateFrequency": "Every 1-5 seconds"
+  }
+}

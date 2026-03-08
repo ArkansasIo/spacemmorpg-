@@ -1,0 +1,50 @@
+[
+  {
+    "ID": "GuardianPrime",
+    "DisplayName": "Guardian Prime",
+    "Description": "Ancient defense core reactivated by relic signals.",
+    "ThreatTier": 7,
+    "Hull": 150000,
+    "Shield": 90000,
+    "Attack": 32000,
+    "ArmorClass": 6,
+    "Speed": 1200,
+    "RewardScore": 4500
+  },
+  {
+    "ID": "LeviathanCarrier",
+    "DisplayName": "Leviathan Carrier",
+    "Description": "Massive carrier-class boss with heavy support craft.",
+    "ThreatTier": 8,
+    "Hull": 220000,
+    "Shield": 120000,
+    "Attack": 41000,
+    "ArmorClass": 7,
+    "Speed": 900,
+    "RewardScore": 6200
+  },
+  {
+    "ID": "WardenOfAsh",
+    "DisplayName": "Warden of Ash",
+    "Description": "Siege boss spawned during catastrophic flare events.",
+    "ThreatTier": 9,
+    "Hull": 300000,
+    "Shield": 155000,
+    "Attack": 52000,
+    "ArmorClass": 8,
+    "Speed": 750,
+    "RewardScore": 8100
+  },
+  {
+    "ID": "EclipseHarbinger",
+    "DisplayName": "Eclipse Harbinger",
+    "Description": "Ultra-tier anomaly boss with adaptive targeting.",
+    "ThreatTier": 10,
+    "Hull": 420000,
+    "Shield": 230000,
+    "Attack": 70000,
+    "ArmorClass": 10,
+    "Speed": 650,
+    "RewardScore": 11000
+  }
+]

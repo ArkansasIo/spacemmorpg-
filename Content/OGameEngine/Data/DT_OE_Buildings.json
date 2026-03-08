@@ -1,0 +1,38 @@
+[
+  {
+    "ID": "MetalMine",
+    "DisplayName": "Metal Mine",
+    "BaseMetal": 60,
+    "BaseCrystal": 15,
+    "BaseDeuterium": 0,
+    "BaseEnergy": 0,
+    "CostFactor": 1.5,
+    "BaseBuildTime": 60,
+    "TimeFactor": 1.1,
+    "MaxLevel": 100
+  },
+  {
+    "ID": "CrystalMine",
+    "DisplayName": "Crystal Mine",
+    "BaseMetal": 48,
+    "BaseCrystal": 24,
+    "BaseDeuterium": 0,
+    "BaseEnergy": 0,
+    "CostFactor": 1.6,
+    "BaseBuildTime": 60,
+    "TimeFactor": 1.1,
+    "MaxLevel": 100
+  },
+  {
+    "ID": "DeuteriumSynthesizer",
+    "DisplayName": "Deuterium Synthesizer",
+    "BaseMetal": 225,
+    "BaseCrystal": 75,
+    "BaseDeuterium": 0,
+    "BaseEnergy": 0,
+    "CostFactor": 1.5,
+    "BaseBuildTime": 90,
+    "TimeFactor": 1.1,
+    "MaxLevel": 100
+  }
+]

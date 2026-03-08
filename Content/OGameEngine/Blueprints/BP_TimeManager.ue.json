@@ -1,0 +1,68 @@
+// Blueprint Class Definition: BP_TimeManager
+// Extends: AOETimeManager
+// Purpose: Server clock sync (anti-cheat), production timing
+
+{
+  "ClassName": "BP_TimeManager",
+  "BaseClass": "AOETimeManager",
+  "Implemented": true,
+  "TimeSyncSystem": {
+    "Authority": "Server maintains clock",
+    "Format": "Unix timestamps (seconds)",
+    "Accuracy": "±1 second from server",
+    "SyncInterval": "60 seconds",
+    "Protocol": "Client requests → Server responds"
+  },
+  "Functions": {
+    "GetServerTime": "Get current server time",
+    "SyncWithServer": "Request time correction",
+    "DetectTimeAnomaly": "Check for cheating",
+    "GetTimeOffset": "Current correction value",
+    "GetSyncStatus": "Sync quality indicator"
+  },
+  "ClientSyncProcess": {
+    "Step1": "Client sends local time",
+    "Step2": "Server sends correction offset",
+    "Step3": "Client calculates: LocalTime + Offset",
+    "Step4": "All calculations use corrected time",
+    "Step5": "Repeat every 60 seconds"
+  },
+  "AntiCheatMeasures": {
+    "LocalTimeBypass": "Ignored completely",
+    "TimeJumps": "Detected and logged",
+    "Offline": "Max 30 days production",
+    "FutureTime": "Rejected, reverts to last sync",
+    "BackwardTime": "Flagged, investigation triggered"
+  },
+  "AnomalyDetection": {
+    "Threshold": "300 second variance",
+    "Logging": "All discrepancies recorded",
+    "Flags": "Multiple = account review",
+    "Response": "Force resync, restrict actions"
+  },
+  "ProductionDependency": {
+    "OfflineProduction": "Calculated on login",
+    "BuildQueue": "Times based on server clock",
+    "ResearchQueue": "Duration validated server-side",
+    "FleetTravel": "Arrival time = now + duration"
+  },
+  "Events": [
+    "OnTimeSynced(Offset)",
+    "OnTimeAnomalyDetected(Discrepancy)",
+    "OnSyncFailed(Error)",
+    "OnOfflineProduction(Resources)",
+    "OnProductionComplete(ItemID)"
+  ],
+  "Configuration": {
+    "SyncInterval": 60,
+    "MaxOfflineTime": 2592000 (30 days),
+    "AnomalyThreshold": 300,
+    "NetworkLatency": "Adjusted automatically"
+  },
+  "BlueprintCustomization": {
+    "TimerDisplay": "Show sync status UI",
+    "Debug": "Display offset values",
+    "Warnings": "Alert on anomalies",
+    "NetworkMonitor": "Latency display"
+  }
+}

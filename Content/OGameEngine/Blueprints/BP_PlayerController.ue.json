@@ -1,0 +1,61 @@
+// Blueprint Class Definition: BP_PlayerController
+// Extends: AOEPlayerController
+// Purpose: Handles player input, camera, and UI interaction
+
+{
+  "ClassName": "BP_PlayerController",
+  "BaseClass": "AOEPlayerController",
+  "Implemented": true,
+  "InputBindings": {
+    "Keyboard": {
+      "Tab": "ToggleMainHUD",
+      "M": "ShowGalaxyMap",
+      "F": "ShowFleetPanel",
+      "B": "ShowBuildingsPanel",
+      "R": "ShowResearchTree",
+      "A": "ShowAlliancePanel",
+      "N": "ShowNotifications",
+      "Escape": "ShowPauseMenu",
+      "1-6": "SwitchPlanet"
+    },
+    "Mouse": {
+      "LeftClick": "SelectUI",
+      "RightClick": "DeselectUI",
+      "ScrollUp": "ZoomIn",
+      "ScrollDown": "ZoomOut",
+      "Drag": "PanView"
+    }
+  },
+  "HUDElements": [
+    "MainHUD (WBP_OE_MainHUD)",
+    "ResourceDisplay",
+    "ProductionQueue",
+    "NotificationToasts",
+    "MiniMap"
+  ],
+  "Functions": {
+    "SetupInput": "Bind input actions to game functions",
+    "HandlePlanetSwitch": "Change active planet, update HUD",
+    "HandleUIInput": "Route UI clicks to appropriate handlers",
+    "SendFleet": "Validate and launch fleet",
+    "BuildBuilding": "Start construction on planet",
+    "ColonizePlanet": "Claim new planet"
+  },
+  "Events": [
+    "OnPlanetSwitched(PlanetID)",
+    "OnFleetSent(FleetID)",
+    "OnBuildingStarted(BuildingID)",
+    "OnUIStateChanged(NewState)"
+  ],
+  "State": {
+    "SelectedPlanetID": "FString",
+    "CurrentUIPage": "EOEHUDPage",
+    "ControlMode": "EControlMode"
+  },
+  "Blueprint Customization": {
+    "CustomInputMaps": "Add gamepad, alternative controls",
+    "CameraSetup": "Configure tactical view camera",
+    "UIFeedback": "Add custom sounds, visual effects",
+    "Accessibility": "Implement colorblind modes, text scaling"
+  }
+}

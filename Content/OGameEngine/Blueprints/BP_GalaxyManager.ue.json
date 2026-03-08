@@ -1,0 +1,65 @@
+// Blueprint Class Definition: BP_GalaxyManager
+// Extends: AOEGalaxyManager
+// Purpose: 37,500 planet database, colonization, discovery
+
+{
+  "ClassName": "BP_GalaxyManager",
+  "BaseClass": "AOEGalaxyManager",
+  "Implemented": true,
+  "GalaxyStructure": {
+    "Galaxies": 5,
+    "SystemsPerGalaxy": 500,
+    "PlanetsPerSystem": 15,
+    "TotalPlanets": 37500,
+    "CoordinateFormat": "[Galaxy:System:Position]"
+  },
+  "PlanetTypes": [
+    "Planet (Colonizable)",
+    "Moon (1 field max)",
+    "DebrisField (Resource source)",
+    "ExpeditionSlot (Special)",
+    "EmptySlot (Unclaimed)"
+  ],
+  "Functions": {
+    "InitializeGalaxy": "Generate all 37,500 planets at start",
+    "ColonizePlanet": "Claim empty planet, create colony",
+    "GetPlanetAtCoordinates": "O(1) lookup by coordinate",
+    "FindEmptySlots": "Discovery system for expansion",
+    "GetPlayerPlanets": "Query all owned planets",
+    "DestroyPlanet": "Remove from control, create debris",
+    "GenerateMoon": "Rare moon generation on planets",
+    "GetNearestPlanets": "Query nearby locations"
+  },
+  "PlanetData": {
+    "Temperature": "-100 to +200°C",
+    "Size": "Variable (affects building slots)",
+    "GasClass": "H, N, K, G, M (determines temp)",
+    "Resources": "Varied minerals and energy",
+    "Population": "0 (for future expansion)"
+  },
+  "DiscoverySystem": {
+    "Visibility": "Players see only their planets",
+    "Scouting": "Espionage reveals others",
+    "Neighbors": "Show nearby systems",
+    "Expeditions": "Special discovery missions"
+  },
+  "Events": [
+    "OnPlanetColonized(PlanetCoords)",
+    "OnPlanetDiscovered(PlanetCoords)",
+    "OnPlanetDestroyed(PlanetCoords)",
+    "OnGalaxyInitialized()",
+    "OnMoonGenerated(PlanetCoords)"
+  ],
+  "Performance": {
+    "DataStructure": "Hierarchical grid for fast lookup",
+    "Caching": "Recent queries cached",
+    "LOD": "Distant galaxies simplified",
+    "Streaming": "Load on demand"
+  },
+  "Blueprint Customization": {
+    "CustomGeneration": "Modify planet distribution",
+    "ResourceVariation": "Custom planet types",
+    "TerritoryRules": "Custom claim rules",
+    "VisualRepresentation": "Planet icons/displays"
+  }
+}

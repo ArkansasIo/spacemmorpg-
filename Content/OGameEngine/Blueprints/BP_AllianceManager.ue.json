@@ -1,0 +1,69 @@
+// Blueprint Class Definition: BP_AllianceManager
+// Extends: AOEAllianceManager
+// Purpose: Player alliances, diplomacy, treaties
+
+{
+  "ClassName": "BP_AllianceManager",
+  "BaseClass": "AOEAllianceManager",
+  "Implemented": true,
+  "DiplomacyStatus": [
+    "Neutral",
+    "Allied",
+    "Hostile",
+    "Truce",
+    "Vassalized"
+  ],
+  "Functions": {
+    "CreateAlliance": "Found new alliance with founder",
+    "JoinAlliance": "Player joins existing alliance",
+    "LeaveAlliance": "Player leaves, 7-day cooldown",
+    "DisbandAlliance": "Founder dissolves alliance",
+    "SetDiplomacyRelation": "Establish relationship status",
+    "GetDiplomacyRelation": "Query relationship between players",
+    "DeclareWar": "Enable combat between players",
+    "ProposePeace": "Request ceasefire",
+    "GetAllianceMembers": "List all members",
+    "GetAllianceStats": "Total power, resources, etc"
+  },
+  "AllianceBenefits": {
+    "ResourceSharing": "+1% per member",
+    "ProductionBonus": "+3% for all",
+    "TechSharing": "Research shared",
+    "DefenseMutual": "Can assist defense",
+    "TradeAccess": "Favorable exchange rates"
+  },
+  "DiplomacyEffects": {
+    "Allied": "Can see planets, coordinate attacks",
+    "Hostile": "Can attack anytime, see as enemy",
+    "Truce": "Cannot attack for duration",
+    "Vassalized": "Pay tribute, get protection"
+  },
+  "WarSystem": {
+    "DeclareWar": "Relation set to Hostile",
+    "CombatEnabled": "Can attack member planets",
+    "NoProtection": "Defenses available",
+    "PeaceTerms": "Negotiable settlement"
+  },
+  "TreatySystem": {
+    "LengthOptions": "1 day to unlimited",
+    "BothMustAgree": "Mutual consent required",
+    "EarlyTermination": "Withdraw with penalty",
+    "Automatic": "Expiration after duration"
+  },
+  "Events": [
+    "OnAllianceCreated(AllianceID)",
+    "OnPlayerJoinedAlliance(PlayerID, AllianceID)",
+    "OnPlayerLeftAlliance(PlayerID, AllianceID)",
+    "OnWarDeclared(Aggressor, Target)",
+    "OnPeaceProposed(From, To)",
+    "OnTreatyAgreed(Player1, Player2)",
+    "OnDiplomacyChanged(Player1, Player2, NewStatus)"
+  ],
+  "BlueprintCustomization": {
+    "CustomBenefits": "Add new alliance perks",
+    "Diplomacy": "Implement custom relations",
+    "VoiceChat": "Alliance communication",
+    "UI": "Alliance management interface",
+    "Events": "Custom alliance events"
+  }
+}

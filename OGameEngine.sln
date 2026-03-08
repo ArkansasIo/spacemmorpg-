@@ -1,0 +1,198 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31314.256
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Automation", "Automation", "{0BFBE63A-B98A-3411-8EEB-8918FEC737B3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Engine", "Engine", "{233774A8-CC9D-3FA9-86D1-90573E92B704}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Programs", "Programs", "{A338B9E2-A559-34BE-A46D-F789DD488FAD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Rules", "Rules", "{C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{57713676-9DBE-331C-AD10-26632AC9EE0C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UnrealBuildTool.Plugins", "UnrealBuildTool.Plugins", "{7B5CFB44-F0FB-31DF-AE62-C3C096A29A7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarketplaceRules", "..\..\New folder (2)\UE_5.7\Engine\Intermediate\Build\BuildRulesProjects\MarketplaceRules\MarketplaceRules.csproj", "{AAFC9F72-A2B8-365D-A910-A2A9ECDC982D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE5ProgramRules", "..\..\New folder (2)\UE_5.7\Engine\Intermediate\Build\BuildRulesProjects\UE5ProgramRules\UE5ProgramRules.csproj", "{C3D55FF8-6193-3382-9574-E63E694F1328}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE5Rules", "..\..\New folder (2)\UE_5.7\Engine\Intermediate\Build\BuildRulesProjects\UE5Rules\UE5Rules.csproj", "{7C0C367E-E493-3B97-A601-EC8F4F35CAFA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisionOS.Automation", "..\..\New folder (2)\UE_5.7\Engine\Platforms\VisionOS\Source\Programs\AutomationTool\VisionOS.Automation.csproj", "{903E35BA-8190-3E0C-A47E-B94B3E880A5B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScriptGeneratorUbtPlugin.ubtplugin", "..\..\New folder (2)\UE_5.7\Engine\Plugins\ScriptPlugin\Source\ScriptGeneratorUbtPlugin\ScriptGeneratorUbtPlugin.ubtplugin.csproj", "{CD8491CD-2E85-39B4-A935-FD0FE0F9C024}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Android.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Android\Android.Automation.csproj", "{8803F109-19BF-3D4B-A1E3-4978880D97E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Apple.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Apple\Apple.Automation.csproj", "{7B5691EA-924B-3913-851D-D34E659088A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutomationTool", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\AutomationTool.csproj", "{90C936DF-52E1-3A8E-A531-D9788A800512}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutomationUtils.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\AutomationUtils\AutomationUtils.Automation.csproj", "{4693A1FF-9A5D-3CE4-B7ED-C3914D0B8401}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildGraph.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\BuildGraph\BuildGraph.Automation.csproj", "{82D42B08-58F4-3900-8A03-DF4193B2D897}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CookedEditor.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\CookedEditor\CookedEditor.Automation.csproj", "{AF75E51E-DAD9-3210-A1AA-06B91DC25C7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrowdinLocalization.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\CrowdinLocalization\CrowdinLocalization.Automation.csproj", "{A5F052BB-94DF-3127-BB87-5A386D61D558}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gauntlet.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Gauntlet\Gauntlet.Automation.csproj", "{9F74220D-05FC-320F-8761-233853499304}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Insights.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Insights\Insights.Automation.csproj", "{8142AAC9-3BA1-3A33-9C1F-E4D09D346345}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IOS.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\IOS\IOS.Automation.csproj", "{53B3C5CB-5922-3858-8552-F3786AAB0B85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Linux.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Linux\Linux.Automation.csproj", "{B1684936-4B1A-305A-B30C-926F13DA1536}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LiveLinkHub.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\LiveLinkHub\LiveLinkHub.Automation.csproj", "{3D86570D-C0DE-34A8-8105-8628C0C015F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Localization.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Localization\Localization.Automation.csproj", "{1C310A05-24C2-3CEF-85F1-9698FB9AE185}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LowLevelTests.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\LowLevelTests\LowLevelTests.Automation.csproj", "{1D016920-CF40-3159-B174-23B2237E672E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mac.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Mac\Mac.Automation.csproj", "{8F2D0B08-0959-337D-85F8-832D934DBD4E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mutable.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Mutable\Mutable.Automation.csproj", "{342EE4AE-D827-316D-8876-CDA117A262AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OneSkyLocalization.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\OneSkyLocalization\OneSkyLocalization.Automation.csproj", "{2935D00B-3EAB-30FF-8A77-24285276E2BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutomationScripts.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Scripts\AutomationScripts.Automation.csproj", "{7D42C15C-A29D-36B2-A15E-CEFD8A44A163}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartlingLocalization.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\SmartlingLocalization\SmartlingLocalization.Automation.csproj", "{49B0F442-D2E8-3CB7-A6A4-A960CA30E602}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamDeck.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\SteamDeck\SteamDeck.Automation.csproj", "{7B2479EF-658C-36B3-BC4E-F202AD28C600}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Turnkey.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Turnkey\Turnkey.Automation.csproj", "{2C35B876-2590-3115-A1A5-56053515F54E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TVOS.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\TVOS\TVOS.Automation.csproj", "{BB3D1848-771F-319A-853B-24B945432A20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Win.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\Win\Win.Automation.csproj", "{B3686FB3-CFBA-3E37-B3FE-1026D9B1DD78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XLocLocalization.Automation", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\AutomationTool\XLocLocalization\XLocLocalization.Automation.csproj", "{7B4BC764-FC17-3E58-8901-8BDAE30D1276}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.AspNet", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.AspNet\EpicGames.AspNet.csproj", "{2B785835-B6FE-3E6F-898D-89F885861BD9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.BuildGraph", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.BuildGraph\EpicGames.BuildGraph.csproj", "{51E98287-EFAE-302D-8346-0DB9A683084B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Build", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Build\EpicGames.Build.csproj", "{820996F5-F633-31D4-B3E7-83DE067649F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Core", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Core\EpicGames.Core.csproj", "{52B404AF-1AE9-366D-A265-AEA40D4CC59F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Horde", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Horde\EpicGames.Horde.csproj", "{676FC2FA-3B0A-3038-8ADB-FDC6589E0956}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.IoHash", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.IoHash\EpicGames.IoHash.csproj", "{121BEEBB-62F8-36D2-9072-FBB59A823668}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.MongoDB", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.MongoDB\EpicGames.MongoDB.csproj", "{63AB3AE6-BC2A-3246-BEE7-B030B58F01C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.MsBuild", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.MsBuild\EpicGames.MsBuild.csproj", "{257697A9-C9BB-3BC4-85BF-9244222E20AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.OIDC", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.OIDC\EpicGames.OIDC.csproj", "{219CCA96-AEF5-3079-8CF0-2582395EE768}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Oodle", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Oodle\EpicGames.Oodle.csproj", "{75DF282E-9A59-3BE7-B636-BC8B234A7E5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Perforce.Fixture", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Perforce.Fixture\EpicGames.Perforce.Fixture.csproj", "{672FFF6B-3CCE-3865-A899-B0B6FFC85CB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Perforce.Managed", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Perforce.Managed\EpicGames.Perforce.Managed.csproj", "{608CBE72-399F-3EE6-8540-DCCF62B6F91F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Perforce", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Perforce\EpicGames.Perforce.csproj", "{89C9FC5E-AD10-3271-8EC7-DE878FA4EFCF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.ProjectStore", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.ProjectStore\EpicGames.ProjectStore.csproj", "{87F3A6DB-C1BC-3EE9-9FAE-2FA7F2ECEB5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Redis", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Redis\EpicGames.Redis.csproj", "{4C9EC5DD-5B8C-35DD-9A75-C543AC7579E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.ScriptBuild", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.ScriptBuild\EpicGames.ScriptBuild.csproj", "{A883E8D2-1A10-36D0-99F9-4D04AC90ACC1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Serialization", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Serialization\EpicGames.Serialization.csproj", "{A3FB2291-DB99-3EA7-AFB3-1D9CAD63D1D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Slack", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Slack\EpicGames.Slack.csproj", "{6376B8EC-151C-364F-9E7D-A958910D49E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.Tracing", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.Tracing\EpicGames.Tracing.csproj", "{A7C35374-A2CE-3E86-B3CB-2C451798A88C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.UBA", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.UBA\EpicGames.UBA.csproj", "{90BB7DEF-5ADC-3ECD-8DB7-85DBF3759C31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EpicGames.UHT", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\Shared\EpicGames.UHT\EpicGames.UHT.csproj", "{42055C64-D3D4-3DA2-8815-7F66BEA76DB6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnrealBuildTool", "..\..\New folder (2)\UE_5.7\Engine\Source\Programs\UnrealBuildTool\UnrealBuildTool.csproj", "{225B1C44-49B7-37B0-BD71-3C0CF6DDC913}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UE5", "Intermediate\ProjectFiles\UE5.vcxproj", "{C18FAFE0-EAA4-3BD4-9A71-E9E1621C7EB6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Visualizers", "Visualizers", "{1CCEC849-CC72-4C59-8C36-2F7C38706D4C}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\New folder (2)\UE_5.7\Engine\Extras\VisualStudioDebugging\Unreal.natvis = ..\..\New folder (2)\UE_5.7\Engine\Extras\VisualStudioDebugging\Unreal.natvis
+		..\..\New folder (2)\UE_5.7\Engine\Extras\VisualStudioDebugging\Unreal.natstepfilter = ..\..\New folder (2)\UE_5.7\Engine\Extras\VisualStudioDebugging\Unreal.natstepfilter
+		..\..\New folder (2)\UE_5.7\Engine\Extras\VisualStudioDebugging\Unreal.natjmc = ..\..\New folder (2)\UE_5.7\Engine\Extras\VisualStudioDebugging\Unreal.natjmc
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	EndGlobalSection
+	# UnrealVS Section
+	GlobalSection(ddbf523f-7eb6-4887-bd51-85a714ff87eb) = preSolution
+		AvailablePlatforms=
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C18FAFE0-EAA4-3BD4-9A71-E9E1621C7EB6} = {233774A8-CC9D-3FA9-86D1-90573E92B704}
+		{90C936DF-52E1-3A8E-A531-D9788A800512} = {A338B9E2-A559-34BE-A46D-F789DD488FAD}
+		{225B1C44-49B7-37B0-BD71-3C0CF6DDC913} = {A338B9E2-A559-34BE-A46D-F789DD488FAD}
+		{0BFBE63A-B98A-3411-8EEB-8918FEC737B3} = {A338B9E2-A559-34BE-A46D-F789DD488FAD}
+		{57713676-9DBE-331C-AD10-26632AC9EE0C} = {A338B9E2-A559-34BE-A46D-F789DD488FAD}
+		{7B5CFB44-F0FB-31DF-AE62-C3C096A29A7B} = {A338B9E2-A559-34BE-A46D-F789DD488FAD}
+		{903E35BA-8190-3E0C-A47E-B94B3E880A5B} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{8803F109-19BF-3D4B-A1E3-4978880D97E1} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{7B5691EA-924B-3913-851D-D34E659088A7} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{4693A1FF-9A5D-3CE4-B7ED-C3914D0B8401} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{82D42B08-58F4-3900-8A03-DF4193B2D897} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{AF75E51E-DAD9-3210-A1AA-06B91DC25C7E} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{A5F052BB-94DF-3127-BB87-5A386D61D558} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{9F74220D-05FC-320F-8761-233853499304} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{8142AAC9-3BA1-3A33-9C1F-E4D09D346345} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{53B3C5CB-5922-3858-8552-F3786AAB0B85} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{B1684936-4B1A-305A-B30C-926F13DA1536} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{3D86570D-C0DE-34A8-8105-8628C0C015F6} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{1C310A05-24C2-3CEF-85F1-9698FB9AE185} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{1D016920-CF40-3159-B174-23B2237E672E} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{8F2D0B08-0959-337D-85F8-832D934DBD4E} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{342EE4AE-D827-316D-8876-CDA117A262AD} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{2935D00B-3EAB-30FF-8A77-24285276E2BE} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{7D42C15C-A29D-36B2-A15E-CEFD8A44A163} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{49B0F442-D2E8-3CB7-A6A4-A960CA30E602} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{7B2479EF-658C-36B3-BC4E-F202AD28C600} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{2C35B876-2590-3115-A1A5-56053515F54E} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{BB3D1848-771F-319A-853B-24B945432A20} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{B3686FB3-CFBA-3E37-B3FE-1026D9B1DD78} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{7B4BC764-FC17-3E58-8901-8BDAE30D1276} = {0BFBE63A-B98A-3411-8EEB-8918FEC737B3}
+		{2B785835-B6FE-3E6F-898D-89F885861BD9} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{51E98287-EFAE-302D-8346-0DB9A683084B} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{820996F5-F633-31D4-B3E7-83DE067649F1} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{52B404AF-1AE9-366D-A265-AEA40D4CC59F} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{676FC2FA-3B0A-3038-8ADB-FDC6589E0956} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{121BEEBB-62F8-36D2-9072-FBB59A823668} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{63AB3AE6-BC2A-3246-BEE7-B030B58F01C9} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{257697A9-C9BB-3BC4-85BF-9244222E20AB} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{219CCA96-AEF5-3079-8CF0-2582395EE768} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{75DF282E-9A59-3BE7-B636-BC8B234A7E5E} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{672FFF6B-3CCE-3865-A899-B0B6FFC85CB5} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{608CBE72-399F-3EE6-8540-DCCF62B6F91F} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{89C9FC5E-AD10-3271-8EC7-DE878FA4EFCF} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{87F3A6DB-C1BC-3EE9-9FAE-2FA7F2ECEB5E} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{4C9EC5DD-5B8C-35DD-9A75-C543AC7579E1} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{A883E8D2-1A10-36D0-99F9-4D04AC90ACC1} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{A3FB2291-DB99-3EA7-AFB3-1D9CAD63D1D9} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{6376B8EC-151C-364F-9E7D-A958910D49E0} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{A7C35374-A2CE-3E86-B3CB-2C451798A88C} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{90BB7DEF-5ADC-3ECD-8DB7-85DBF3759C31} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{42055C64-D3D4-3DA2-8815-7F66BEA76DB6} = {57713676-9DBE-331C-AD10-26632AC9EE0C}
+		{CD8491CD-2E85-39B4-A935-FD0FE0F9C024} = {7B5CFB44-F0FB-31DF-AE62-C3C096A29A7B}
+		{AAFC9F72-A2B8-365D-A910-A2A9ECDC982D} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
+		{C3D55FF8-6193-3382-9574-E63E694F1328} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
+		{7C0C367E-E493-3B97-A601-EC8F4F35CAFA} = {C2F57ECE-B26F-39D8-BDA7-C1D40BD8F180}
+	EndGlobalSection
+EndGlobal

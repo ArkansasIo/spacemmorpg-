@@ -1,0 +1,62 @@
+// Blueprint Class Definition: BP_GameInstance
+// Extends: UOEGameInstance
+// Purpose: Session manager, persists between levels, central hub
+
+{
+  "ClassName": "BP_GameInstance",
+  "BaseClass": "UOEGameInstance",
+  "Implemented": true,
+  "ManagerReferences": [
+    "AOEEconomyManager",
+    "AOEGalaxyManager",
+    "AOEFleetManager",
+    "AOEReportManager",
+    "AOEAllianceManager",
+    "AOETimeManager"
+  ],
+  "SessionData": {
+    "PlayerID": "FString",
+    "PlayerName": "FString",
+    "Rank": "int32",
+    "TotalPoints": "int64",
+    "PlanetIDs": "TArray<FString>",
+    "CurrentPlanetID": "FString",
+    "IsOnline": "bool",
+    "LastLoginTime": "int64",
+    "TotalPlayTime": "int32"
+  },
+  "Functions": {
+    "InitManagers": "Create and initialize all manager instances",
+    "GetEconomyManager": "Returns AOEEconomyManager*",
+    "GetGalaxyManager": "Returns AOEGalaxyManager*",
+    "GetFleetManager": "Returns AOEFleetManager*",
+    "GetReportManager": "Returns AOEReportManager*",
+    "GetAllianceManager": "Returns AOEAllianceManager*",
+    "GetTimeManager": "Returns AOETimeManager*",
+    "GetPlayerPlanets": "Returns TArray<FOEPlanetData>",
+    "GetPlayerResources": "Returns total FOEResourceSet",
+    "SaveGameProgress": "Serialize all state to database",
+    "LoadGameProgress": "Deserialize player data, restore state",
+    "BroadcastGameEvent": "Send event to all managers"
+  },
+  "PersistenceSystem": {
+    "SaveFormat": "JSON/Binary",
+    "AutoSaveInterval": 300,
+    "CloudSync": "Optional cloud save integration",
+    "Versioning": "Handle save format upgrades"
+  },
+  "Events": [
+    "OnPlayerLoggedIn(PlayerID)",
+    "OnPlayerLoggedOut()",
+    "OnGameSaved()",
+    "OnGameLoaded()",
+    "OnManagersInitialized()",
+    "OnEventBroadcasted(EventType, EventData)"
+  ],
+  "Blueprint Customization": {
+    "CustomPersistence": "Implement database backend",
+    "Analytics": "Track player metrics",
+    "CloudIntegration": "Add cloud save support",
+    "NetCode": "Configure replication settings"
+  }
+}

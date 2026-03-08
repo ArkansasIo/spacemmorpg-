@@ -1,0 +1,20 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.OGameEngine.gen.cpp.obj": [
+			"OEAllianceManager.gen.cpp.obj",
+			"OEDataTypes.gen.cpp.obj",
+			"OEFleetManager.gen.cpp.obj",
+			"OEFormulaLibrary.gen.cpp.obj",
+			"OEGameInstance.gen.cpp.obj",
+			"OEGameModeBase.gen.cpp.obj",
+			"OEMainHUDWidget.gen.cpp.obj",
+			"OEPlanetComponent.gen.cpp.obj",
+			"OEPlayerController.gen.cpp.obj",
+			"OEPlayerState.gen.cpp.obj",
+			"OEReportManager.gen.cpp.obj",
+			"OETimeManager.gen.cpp.obj",
+			"OGameEngine.init.gen.cpp.obj"
+		]
+	}
+}
